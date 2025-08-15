@@ -1,0 +1,57 @@
+{
+  "name": "nft-nimbus",
+  "version": "0.0.1",
+  "private": true,
+  "workspaces": {
+    "packages": [
+      "packages/*"
+    ]
+  },
+  "scripts": {
+    "account": "yarn hardhat:account",
+    "account:generate": "yarn workspace @nft-nimbus/hardhat account:generate",
+    "account:import": "yarn workspace @nft-nimbus/hardhat account:import",
+    "chain": "yarn hardhat:chain",
+    "compile": "yarn hardhat:compile",
+    "deploy": "yarn hardhat:deploy",
+    "fork": "yarn hardhat:fork",
+    "format": "yarn next:format && yarn hardhat:format",
+    "generate": "yarn account:generate",
+    "hardhat:account": "yarn workspace @nft-nimbus/hardhat account",
+    "hardhat:chain": "yarn workspace @nft-nimbus/hardhat chain",
+    "hardhat:check-types": "yarn workspace @nft-nimbus/hardhat check-types",
+    "hardhat:compile": "yarn workspace @nft-nimbus/hardhat compile",
+    "hardhat:deploy": "yarn workspace @nft-nimbus/hardhat deploy",
+    "hardhat:flatten": "yarn workspace @nft-nimbus/hardhat flatten",
+    "hardhat:fork": "yarn workspace @nft-nimbus/hardhat fork",
+    "hardhat:format": "yarn workspace @nft-nimbus/hardhat format",
+    "hardhat:generate": "yarn workspace @nft-nimbus/hardhat generate",
+    "hardhat:hardhat-verify": "yarn workspace @nft-nimbus/hardhat hardhat-verify",
+    "hardhat:lint": "yarn workspace @nft-nimbus/hardhat lint",
+    "hardhat:lint-staged": "yarn workspace @nft-nimbus/hardhat lint-staged",
+    "hardhat:test": "yarn workspace @nft-nimbus/hardhat test",
+    "hardhat:verify": "yarn workspace @nft-nimbus/hardhat verify",
+    "postinstall": "husky install",
+    "lint": "yarn nextjs:lint && yarn hardhat:lint",
+    "next:build": "yarn workspace @nft-nimbus/nextjs build",
+    "next:check-types": "yarn workspace @nft-nimbus/nextjs check-types",
+    "next:format": "yarn workspace @nft-nimbus/nextjs format",
+    "next:lint": "yarn workspace @nft-nimbus/nextjs lint",
+    "next:serve": "yarn workspace @nft-nimbus/nextjs serve",
+    "precommit": "lint-staged",
+    "start": "yarn workspace @nft-nimbus/nextjs dev",
+    "test": "yarn hardhat:test",
+    "vercel": "yarn workspace @nft-nimbus/nextjs vercel",
+    "vercel:login": "yarn workspace @nft-nimbus/nextjs vercel:login",
+    "vercel:yolo": "yarn workspace @nft-nimbus/nextjs vercel:yolo",
+    "verify": "yarn hardhat:verify"
+  },
+  "devDependencies": {
+    "husky": "~8.0.3",
+    "lint-staged": "~13.2.2"
+  },
+  "packageManager": "yarn@3.2.3",
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
